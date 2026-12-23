@@ -86,4 +86,4 @@ Odsek 4 ustanovuje lehotu do 31. decembra 2011 na usporiadanie vzťahov medzi vl
 
 > Tento zákon nadobúda účinnosť 1. júna 2009.
 
-Zákon nadobudol účinnosť 1. júna 2009. Od tohto dňa sa uplatňujú fikcie podľa § 18 ods. 1 a 2 a začala plynúť lehota na usporiadanie vzťahov s vlastníkmi nehnuteľností podľa § 18 ods. 4. Komentované konsolidované znenie je účinné od 15. 3. 2013; Slov-Lex ku dňu stiahnutia eviduje aj budúce znenie s účinnosťou od 1. 1. 2027, ktorého obsah tento komentár nevykladá.
+Zákon nadobudol účinnosť 1. júna 2009. Od tohto dňa sa uplatňujú fikcie podľa § 18 ods. 1 a 2 a začala plynúť lehota na usporiadanie vzťahov s vlastníkmi nehnuteľností podľa § 18 ods. 4. Komentár vychádza zo znenia účinného od 1. 1. 2027, ktoré zohľadňuje novelu č. 146/2023 Z. z. (monitorovanie a hodnotenie klimatických podmienok vhodných na liečenie podľa § 5 a § 8 ods. 3, povinnosť súčinnosti orgánov pri prevádzkovaní sietí podľa § 9 ods. 6 a nový § 13 ods. 3 s prečíslovaním nasledujúcich odsekov); predchádzajúce konsolidované znenie bolo účinné od 15. 3. 2013 do 31. 12. 2026.
