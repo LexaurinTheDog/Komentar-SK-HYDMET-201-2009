@@ -164,7 +164,7 @@ Príklad: Podnik, ktorý odoberá podzemnú vodu zo studne pre výrobu, dostane 
 
 **Znenie predpisu:**
 
-> (1) Štátna meteorologická služba hodnotí stav a vývoj atmosféry a ďalších zložiek klimatického systému a zabezpečuje výkon predpovednej a výstražnej poveternostnej služby a varovných systémov kvality ovzdušia.
+> (1) Štátna meteorologická služba hodnotí stav a vývoj atmosféry a ďalších zložiek klimatického systému a zabezpečuje výkon predpovednej a výstražnej poveternostnej služby a varovných systémov kvality ovzdušia a monitorovanie a hodnotenie klimatických podmienok vhodných na liečenie.
 >
 > (2) Pri výkone štátnej meteorologickej služby ústav zabezpečuje
 >
@@ -186,21 +186,35 @@ Príklad: Podnik, ktorý odoberá podzemnú vodu zo studne pre výrobu, dostane 
 >
 > i) vydávanie predpovedí počasia a meteorologických výstrah na nebezpečné poveternostné javy,
 >
-> j) vydávanie upozornení na prekročenie limitných hodnôt dávkového príkonu gama žiarenia.
+> j) vydávanie upozornení na prekročenie limitných hodnôt dávkového príkonu gama žiarenia,
+>
+> k) monitorovanie klimatických podmienok vhodných na liečenie v rozsahu a v lehotách podľa osobitného predpisu.[5a]
 >
 > (3) Monitorovanie a hodnotenie úrovne znečistenia ovzdušia sa vykonáva podľa osobitného predpisu.[6]
 >
 > (4) Ústav môže požadovať na účely zisťovania výskytu a hodnotenia stavu a zloženia ovzdušia, stavu pôdy a biosféry údaje a informácie od orgánov verejnej správy a od prevádzkovateľov jej predmetných informačných systémov. Požadované údaje sú tieto osoby povinné poskytnúť bezplatne. Ochrana údajov podľa osobitných predpisov tým nie je dotknutá.
+>
+> (5) Ústav vykonáva monitorovanie klimatických ukazovateľov a kvality ovzdušia v ustanovenom rozsahu podľa osobitného predpisu.[6a] Prevádzkovanie spojené so zabezpečením elektrickej energie pre monitorovanie uhrádza držiteľ povolenia na prevádzkovanie prírodných liečebných kúpeľov. Ak je držiteľov povolenia na prevádzkovanie prírodných liečebných kúpeľov viac, podieľajú sa na úhrade nákladov všetci pomerne podľa počtu lôžok.
+
+*Poznámka pod čiarou:* [5a] Tretia časť zákona č. 538/2005 Z. z. o prírodných liečivých vodách, prírodných liečebných kúpeľoch, kúpeľných miestach a prírodných minerálnych vodách a o zmene a doplnení niektorých zákonov v znení neskorších predpisov. Vyhláška Ministerstva zdravotníctva Slovenskej republiky č. 87/2006 Z. z. o požiadavkách na klimatické podmienky vhodné na liečenie a o rozsahu a podmienkach ich monitorovania.
 
 *Poznámka pod čiarou:* [6] § 5 ods. 8 zákona č. 478/2002 Z. z. o ochrane ovzdušia a ktorým sa dopĺňa zákon č. 401/1998 Z. z. o poplatkoch za znečisťovanie ovzdušia v znení neskorších predpisov (zákon o ovzduší) v znení neskorších predpisov.
 
-Ustanovenie upravuje štátnu meteorologickú službu paralelne s hydrologickou službou v § 4. Odsek 1 vymedzuje jej funkciu širšie než len ako predpoveď počasia: služba hodnotí stav a vývoj atmosféry a ďalších zložiek klimatického systému [§ 2 písm. c)] a zabezpečuje výkon predpovednej a výstražnej poveternostnej služby a varovných systémov kvality ovzdušia.
+*Poznámka pod čiarou:* [6a] § 3 vyhlášky Ministerstva zdravotníctva Slovenskej republiky č. 87/2006 Z. z.
 
-Odsek 2 obsahuje desať činností [písm. a) až j)]: identifikáciu monitorovacích lokalít, sledovanie a hodnotenie stavu atmosféry a parametrov klimatického systému, prevádzku siete, uchovávanie údajov, prevádzku databáz a predpovedných systémov, poskytovanie údajov, produktov a informácií, vydávanie predpovedí počasia a meteorologických výstrah na nebezpečné poveternostné javy [písm. i)] a vydávanie upozornení na prekročenie limitných hodnôt dávkového príkonu gama žiarenia [písm. j)]. Posledná úloha nadväzuje na to, že súčasťou meteorologickej siete sú aj stanice na meranie dávkového príkonu gama žiarenia (§ 9 ods. 4 písm. d)); ústav tu plní funkciu včasného upozornenia na radiačnú situáciu, hoci samotné limitné hodnoty zákon neustanovuje.
+Ustanovenie upravuje štátnu meteorologickú službu paralelne s hydrologickou službou v § 4. Od 1. 1. 2027 novela č. 146/2023 Z. z. rozšírila obsah služby o monitorovanie a hodnotenie klimatických podmienok vhodných na liečenie a doplnila nový odsek 5 o monitorovaní pre potreby prírodných liečebných kúpeľov.
 
-Odsek 3 je kolíznou normou: monitorovanie a hodnotenie úrovne znečistenia ovzdušia sa vykonáva podľa osobitného predpisu, na ktorý poznámka pod čiarou odkazuje ako na § 5 ods. 8 zákona č. 478/2002 Z. z. o ochrane ovzdušia (zákon o ovzduší). Zákon o hydrologickej a meteorologickej službe teda nevytvára samostatný režim monitorovania kvality ovzdušia; pre túto oblasť platí osobitná úprava a tento zákon ju len systematicky zaraďuje do rámca meteorologickej služby.
+Odsek 1 vymedzuje funkciu služby širšie než len ako predpoveď počasia: služba hodnotí stav a vývoj atmosféry a ďalších zložiek klimatického systému [§ 2 písm. c)], zabezpečuje výkon predpovednej a výstražnej poveternostnej služby a varovných systémov kvality ovzdušia a po novom aj monitorovanie a hodnotenie klimatických podmienok vhodných na liečenie.
+
+Odsek 2 obsahuje jedenásť činností [písm. a) až k)]: identifikáciu monitorovacích lokalít, sledovanie a hodnotenie stavu atmosféry a parametrov klimatického systému, prevádzku siete, uchovávanie údajov, prevádzku databáz a predpovedných systémov, poskytovanie údajov, produktov a informácií, vydávanie predpovedí počasia a meteorologických výstrah na nebezpečné poveternostné javy [písm. i)] a vydávanie upozornení na prekročenie limitných hodnôt dávkového príkonu gama žiarenia [písm. j)]. Úloha podľa písm. j) nadväzuje na to, že súčasťou meteorologickej siete sú aj stanice na meranie dávkového príkonu gama žiarenia [§ 9 ods. 4 písm. d)]; ústav tu plní funkciu včasného upozornenia na radiačnú situáciu, hoci samotné limitné hodnoty zákon neustanovuje. Nové písm. k) zveruje ústavu monitorovanie klimatických podmienok vhodných na liečenie, a to v rozsahu a v lehotách podľa osobitného predpisu; poznámka pod čiarou odkazuje na tretiu časť zákona č. 538/2005 Z. z. o prírodných liečivých vodách, prírodných liečebných kúpeľoch, kúpeľných miestach a prírodných minerálnych vodách a na vyhlášku Ministerstva zdravotníctva Slovenskej republiky č. 87/2006 Z. z. Rozsah a periodicitu tohto monitorovania teda neurčuje zákon o hydrologickej a meteorologickej službe, ale kúpeľná úprava; účel monitorovania konkretizuje § 8 ods. 3.
+
+Odsek 3 je kolíznou normou: monitorovanie a hodnotenie úrovne znečistenia ovzdušia sa vykonáva podľa osobitného predpisu, na ktorý poznámka pod čiarou odkazuje ako na § 5 ods. 8 zákona č. 478/2002 Z. z. o ochrane ovzdušia (zákon o ovzduší). Zákon teda nevytvára samostatný režim monitorovania kvality ovzdušia; pre túto oblasť platí osobitná úprava a tento zákon ju len systematicky zaraďuje do rámca meteorologickej služby. Poznámka zostala aj po novele nezmenená, preto je pri jej aplikácii potrebné overiť aktuálny právny stav.
 
 Odsek 4 upravuje oprávnenie ústavu požadovať údaje a informácie na účely zisťovania výskytu a hodnotenia stavu a zloženia ovzdušia, stavu pôdy a biosféry. Na rozdiel od § 4 ods. 4 je okruh povinných subjektov užší – zahŕňa len orgány verejnej správy a prevádzkovateľov ich informačných systémov, nie súkromné osoby. Súkromný prevádzkovateľ vlastnej meteorologickej stanice teda podľa tohto ustanovenia povinnosť poskytnúť údaje nemá. Údaje sa poskytujú bezplatne a ochrana údajov podľa osobitných predpisov zostáva nedotknutá.
+
+Nový odsek 5 ukladá ústavu vykonávať monitorovanie klimatických ukazovateľov a kvality ovzdušia v rozsahu ustanovenom osobitným predpisom, ktorým je podľa poznámky pod čiarou § 3 vyhlášky č. 87/2006 Z. z. Druhá a tretia veta zakladajú výnimku z inak verejnoprávneho financovania služby: náklady na prevádzku spojenú so zabezpečením elektrickej energie pre monitorovanie uhrádza držiteľ povolenia na prevádzkovanie prírodných liečebných kúpeľov. Ak je takých držiteľov viac, podieľajú sa na úhrade všetci, a to pomerne podľa počtu lôžok. Povinnosť sa výslovne týka len nákladov na elektrickú energiu, nie ostatných nákladov ústavu na monitorovanie (prístroje, personál, spracovanie údajov).
+
+Príklad: V kúpeľnom mieste pôsobia dvaja držitelia povolenia na prevádzkovanie prírodných liečebných kúpeľov so 150 a 50 lôžkami. Náklady na elektrickú energiu pre monitorovaciu stanicu ústavu znášajú v pomere 3 : 1.
 
 ### § 6 — Rozsah a spôsob vedeckej a výskumnej činnosti na podporu rozvoja hydrologických a meteorologických činností
 

@@ -4,7 +4,9 @@
 
 ## O tomto komentári
 
-Komentár vychádza z konsolidovaného znenia zo štátneho portálu [Slov-Lex](https://www.slov-lex.sk/) – verzie **20130315**, teda znenia účinného od **15. 3. 2013**, ktoré bolo podľa Slov-Lexu účinné aj ku dňu stiahnutia (18. 12. 2026). Slov-Lex ku dňu stiahnutia eviduje aj budúce znenie s účinnosťou od **1. 1. 2027** (verzia 20270101); jeho obsah komentár nevykladá. Zdroj: [HTML](https://static.slov-lex.sk/static/SK/ZZ/2009/201/20130315.html), [PDF](https://static.slov-lex.sk/static/pdf/SK/ZZ/2009/201/ZZ_2009_201_20130315.pdf).
+Komentár vychádza z konsolidovaného znenia zo štátneho portálu [Slov-Lex](https://www.slov-lex.sk/) – verzie **20270101**, teda znenia účinného od **1. 1. 2027** (stiahnuté 22. 12. 2026). Slov-Lex ku dňu stiahnutia neeviduje žiadne ďalšie budúce znenie. Zdroj: [HTML](https://static.slov-lex.sk/static/SK/ZZ/2009/201/20270101.html), [PDF](https://static.slov-lex.sk/static/pdf/SK/ZZ/2009/201/ZZ_2009_201_20270101.pdf).
+
+Komentár bol aktualizovaný na znenie účinné od 1. 1. 2027; prepracované boli ustanovenia § 5, § 8, § 9, § 13 a § 17. Novela č. 146/2023 Z. z. doplnila do meteorologickej služby monitorovanie a hodnotenie klimatických podmienok vhodných na liečenie (§ 5 ods. 1, ods. 2 písm. k) a ods. 5, § 8 ods. 3, § 13 ods. 3), povinnosť orgánov verejnej moci poskytovať ústavu súčinnosť (§ 9 ods. 6) a v nadväznosti na to sa prečíslovali odseky § 13 a odkazy v § 17. Doterajšie znenie bolo účinné od 15. 3. 2013 (verzia 20130315).
 
 ## Základné údaje
 

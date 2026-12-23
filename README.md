@@ -8,9 +8,10 @@ Komentár obsahuje **19 jednotiek** (§ 1 – § 19) v **3 kapitolách**. Pri ka
 
 - **Predpis:** zákon č. 201/2009 Z. z. o štátnej hydrologickej službe a štátnej meteorologickej službe v znení neskorších predpisov
 - **Prijatý:** 29. apríla 2009; **účinnosť od:** 1. júna 2009 (§ 19)
-- **Konsolidované znenie účinné od:** 15. 3. 2013 (verzia 20130315; podľa Slov-Lexu účinná aj ku dňu stiahnutia 18. 12. 2026)
-- **Zdroj znenia:** [Slov-Lex – verzia 20130315](https://static.slov-lex.sk/static/SK/ZZ/2009/201/20130315.html), [PDF](https://static.slov-lex.sk/static/pdf/SK/ZZ/2009/201/ZZ_2009_201_20130315.pdf)
-- **Budúce znenia:** Slov-Lex ku dňu stiahnutia eviduje budúce znenie s účinnosťou od 1. 1. 2027 (verzia 20270101); jeho obsah tento komentár nevykladá.
+- **Konsolidované znenie účinné od:** 1. 1. 2027 (verzia 20270101; stiahnuté zo Slov-Lexu 22. 12. 2026)
+- **Zdroj znenia:** [Slov-Lex – verzia 20270101](https://static.slov-lex.sk/static/SK/ZZ/2009/201/20270101.html), [PDF](https://static.slov-lex.sk/static/pdf/SK/ZZ/2009/201/ZZ_2009_201_20270101.pdf)
+- **Budúce znenia:** Slov-Lex ku dňu stiahnutia (22. 12. 2026) neeviduje žiadne ďalšie budúce znenie.
+- **Aktualizácia:** Komentár bol aktualizovaný na znenie účinné od 1. 1. 2027; prepracované boli ustanovenia § 5, § 8, § 9, § 13 a § 17. Novela č. 146/2023 Z. z. sa týka najmä nového monitorovania klimatických podmienok vhodných na liečenie a s ním súvisiaceho prečíslovania odsekov § 13.
 
 ## Obsah
 
@@ -22,7 +23,7 @@ Prehľad kapitol je v [INDEX.md](INDEX.md). Systematika zákona, členenie komen
 
 ## Metóda
 
-Doslovné znenie predpisu bolo strojovo prevzaté z oficiálneho portálu Slov-Lex (konsolidované znenie, verzia 20130315) a jeho zhoda so zdrojom je overovaná automaticky; poznámky pod čiarou sa uvádzajú tak, ako ich obsahuje zdroj. Výklad vychádza zo samotného textu zákona, jeho systematiky a poznámok pod čiarou, bez využitia komerčných právnych databáz. **Judikatúra nie je súčasťou tejto verzie komentára.** Iné predpisy sa spomínajú len v rozsahu, v akom na ne odkazuje samotný zdroj.
+Doslovné znenie predpisu bolo strojovo prevzaté z oficiálneho portálu Slov-Lex (konsolidované znenie, verzia 20270101) a jeho zhoda so zdrojom je overovaná automaticky; poznámky pod čiarou sa uvádzajú tak, ako ich obsahuje zdroj. Výklad vychádza zo samotného textu zákona, jeho systematiky a poznámok pod čiarou, bez využitia komerčných právnych databáz. **Judikatúra nie je súčasťou tejto verzie komentára.** Iné predpisy sa spomínajú len v rozsahu, v akom na ne odkazuje samotný zdroj.
 
 ## Licencia a výhrada
 
