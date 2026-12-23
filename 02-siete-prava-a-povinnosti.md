@@ -14,7 +14,7 @@
 
 Ustanovenie otvára tretiu časť zákona a určuje funkciu oboch sietí a právnu povahu údajov z nich. Odseky 1 a 2 majú deklaratórny charakter: hydrologická sieť zabezpečuje údaje pre štátne hydrologické činnosti, meteorologická pre štátne meteorologické činnosti. Obsah týchto činností vyplýva z § 4 a § 5.
 
-Normatívne najvýznamnejší je odsek 3, ktorý priznáva údajom zo štátnych sietí status referenčných údajov na území Slovenskej republiky v oblasti vôd, ovzdušia a ďalších zložiek klimatického systému. Referenčný charakter je vymedzený účelovo – pre výkon právomocí orgánov štátnej správy a orgánov verejnej správy, súdov a Národnej rady Slovenskej republiky. Ide o rovnaký okruh subjektov, ktorým sa podľa § 13 ods. 3 produkty a informácie poskytujú bezodplatne.
+Normatívne najvýznamnejší je odsek 3, ktorý priznáva údajom zo štátnych sietí status referenčných údajov na území Slovenskej republiky v oblasti vôd, ovzdušia a ďalších zložiek klimatického systému. Referenčný charakter je vymedzený účelovo – pre výkon právomocí orgánov štátnej správy a orgánov verejnej správy, súdov a Národnej rady Slovenskej republiky. Ide o rovnaký okruh subjektov, ktorým sa podľa § 13 ods. 4 produkty a informácie poskytujú bezodplatne.
 
 Praktický dôsledok spočíva v tom, že ak orgán verejnej moci potrebuje zistiť stav vôd alebo počasia ako skutkovú okolnosť (napr. výšku zrážok v určitom čase a mieste), má k dispozícii údaj, ktorý zákon označuje za referenčný, teda za východiskový a porovnávací údaj. Zákon však výslovne neustanovuje, že by išlo o nevyvrátiteľnú domnienku správnosti; referenčný charakter neznamená, že by súd nemohol hodnotiť aj iné dôkazy (napr. údaje z neštátnej stanice podľa § 9 ods. 5). Pre údaje z neštátnych objektov zákon referenčný status nepriznáva.
 
