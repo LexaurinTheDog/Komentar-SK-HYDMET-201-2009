@@ -174,6 +174,19 @@ Odsek 4 povoľuje šíriť všetky kategórie výstupov – a „najmä“ výst
 
 Príklad: Spravodajský portál prevezme meteorologickú výstrahu ústavu na silný vietor a zverejní ju bez akéhokoľvek označenia pôvodu. Ministerstvo životného prostredia mu môže za porušenie § 13 ods. 4 uložiť pokutu podľa § 17.
 
+
+<a name="jud-sk-ec1ca4084ab69dd280c6"></a>
+
+**Judikatúra — § 13**
+
+[Okresný súd Žilina · 20Cb/148/2012 · 2013-08-15 · ECLI:SK:OSZA:2013:5112216444.2](judikatura/5b538d65ddcc64e5a7ae207f.md)
+
+**Relevantné odôvodnenie**
+
+> Nárok navrhovateľa na zaplatenie odplaty za poskytovanie hydrologických údajov vyplýva priamo z ustanovenia § 13 ods. 3 zákona č. 201/2009 Z.z.
+
+**Význam pre ustanovenie** — Podľa súdu bol priamym základom nároku na odplatu za poskytovanie hydrologických údajov § 13 ods. 3.
+
 ### § 14 — Medzinárodné záväzky
 
 **Znenie predpisu:**
